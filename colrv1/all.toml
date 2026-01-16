@@ -2272,6 +2272,7 @@ srcs = [
     "../svg/emoji_u1f6fa.svg",
     "../svg/emoji_u1f6fb.svg",
     "../svg/emoji_u1f6fc.svg",
+    "../svg/emoji_u1f7d9.svg",
     "../svg/emoji_u1f7e0.svg",
     "../svg/emoji_u1f7e1.svg",
     "../svg/emoji_u1f7e2.svg",
